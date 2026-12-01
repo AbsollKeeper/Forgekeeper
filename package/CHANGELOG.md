@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 0.1.1
 - Output dropped on the ground is picked up within 6 m of the station's output instead of 2 m, so the charcoal kiln's coal that rolls away goes into the chests too. / O que cai no chão é recolhido a até 6 m da saída da estação em vez de 2 m, então o carvão do forno que rola pra longe também vai para os baús.
 - A pile on the ground that doesn't fit in one chest is spread over several; what still doesn't fit stays on the ground. / Uma pilha no chão que não cabe num baú só é dividida entre vários; o que ainda não couber fica no chão.
